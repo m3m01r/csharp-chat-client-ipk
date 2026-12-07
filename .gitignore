@@ -1,0 +1,25 @@
+# .NET build output
+bin/
+obj/
+ipk25chat-client
+*.pdb
+*.dll
+*.exe
+
+# Test results
+TestResults/
+
+# IDE / editor
+.vs/
+.idea/
+.vscode/
+*.user
+*.DotSettings.user
+
+# Archives and OS junk
+*.zip
+*.deb
+.DS_Store
+Thumbs.db
+
+!.gitignore
